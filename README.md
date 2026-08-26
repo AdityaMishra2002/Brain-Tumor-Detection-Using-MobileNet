@@ -1,6 +1,5 @@
 # Brain-Tumor-Detection-Using-MobileNet
 Brain tumor classification using MobileNetV2 transfer learning on MRI images.
-# Brain Tumor Detection Using Transfer Learning
 
 ## 📌 Project Overview
 
